@@ -116,3 +116,99 @@ svg {
     scroll-behavior: auto !important;
   }
 }
+
+body {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  background-color: var(--clr-grey-200);
+  padding: 4rem 1rem; 
+}
+
+.container {
+  background-color: var(--clr-white);
+  padding: 2.4rem 1.2rem;
+  border-radius: 1.2rem 1.2rem 7rem 1.2rem;
+  max-width: 350px;
+  margin-inline: auto;
+}
+
+.form-control {
+  display: grid;
+  gap: .5ch;
+}
+
+label {
+  color: var(--clr-grey-500);
+  text-transform: uppercase;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  opacity: .8;
+}
+
+.form {
+  display: flex;
+  gap: .8em;
+  padding-bottom: 3.4rem;
+  position: relative;
+  border-bottom: 1px solid var(--clr-grey-100);
+}
+
+input {
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 900;
+  padding: .4rem .8rem;
+  border-radius: 8px;
+  outline: 0;
+  border: 1px solid var(--clr-grey-100);
+}
+
+input:focus {
+  border: 1px solid var(--clr-purple-500);
+}
+
+.button {
+  position: absolute;
+  bottom: 0;
+  left: 40%;
+  width: 3.5rem;
+  height: 3.5rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: var(--clr-purple-500);
+  border: 0;
+  outline: 0;
+  transform: translateY(50%);
+  cursor: pointer;
+}
+
+@media (min-width: 450px) {
+  .button {
+    left: 80%;
+  }
+}
+
+.button:focus,
+.button:hover {
+  background-color: var(--clr-black);
+}
+
+.button img {
+  width: 1.6rem;
+}
+
+.age {
+  padding-top: 3rem;
+}
+
+.age p {
+  font-size: 3rem;
+  font-weight: 900;
+  font-style: italic;
+}
+
+.colored {
+  color: var(--clr-purple-500);
+}
