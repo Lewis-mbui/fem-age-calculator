@@ -45,16 +45,16 @@ function calculateAge() {
   let years = today.getFullYear() - birthYear;
   let months = today.getMonth() - birthMonth;
   let days = today.getDate() - birthDay;
-
-  if (months < 0) {
-    months += 12;
-    years--;
-  }
-
+  
   if (days < 0) {
     const prevMonth = new Date(today.getFullYear(), today.getMonth(), 0);
     days += prevMonth.getDate();
     months--;
+  }
+
+  if (months < 0) {
+    months += 12;
+    years--;
   }
 
   return {years, months, days};
