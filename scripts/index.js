@@ -1,6 +1,3 @@
-// const dateInfo = getDateInfo();
-// console.log(dateInfo);
-
 const submitButton = document.querySelector('.js-button');
 const yearsTag = document.querySelector('.js-years');
 const monthsTag = document.querySelector('.js-months');
@@ -48,8 +45,6 @@ function calculateAge() {
   let years = today.getFullYear() - birthYear;
   let months = today.getMonth() - birthMonth;
   let days = today.getDate() - birthDay;
-
-  console.log(today.getMonth(), birthMonth);
 
   if (months < 0) {
     months += 12;
@@ -131,13 +126,6 @@ function checkYear() {
 }
 
 // EVENT LISTENERS
-Object.values(inputs).forEach((input) => {
-  input.addEventListener('input', () => {
-    if (!input.value) input.value = '';
-  })
-});
-
-
 form.addEventListener('submit', (e) => {
   e.preventDefault();
   clearAge();
@@ -149,12 +137,10 @@ form.addEventListener('submit', (e) => {
 
   const allFieldsValid = Object.values(inputs).every((input) => {
     const formControl = input.closest('.form-control');
-
     return (!formControl.classList.contains('error'));
   })
 
   if (allFieldsValid) {
-    console.log('all fields valid');
     const {years, months, days} = calculateAge();
     showAge(years, months, days);
     submitButton.disabled = true;
@@ -166,3 +152,9 @@ form.addEventListener('submit', (e) => {
     return;
   }
 })
+
+Object.values(inputs).forEach((input) => {
+  input.addEventListener('input', () => {
+    if (!input.value) input.value = '';
+  })
+});
