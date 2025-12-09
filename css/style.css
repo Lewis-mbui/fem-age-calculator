@@ -127,7 +127,7 @@ body {
   background-color: var(--clr-white);
   padding: 2.4rem 1.2rem;
   border-radius: 1.2rem 1.2rem 7rem 1.2rem;
-  max-width: 350px;
+  max-width: 360px;
   margin-inline: auto;
 }
 
@@ -163,7 +163,7 @@ label {
   padding-bottom: 3.4rem;
   position: relative;
   border-bottom: 1px solid var(--clr-grey-100);
-  align-items: start;
+  align-items: flex-start;
 }
 
 input {
