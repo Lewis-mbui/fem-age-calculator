@@ -66,9 +66,31 @@ function calculateAge() {
 }
 
 function showAge(years, months, days) {
-  yearsTag.innerText = (years.toString()).padStart(2, 0);
-  monthsTag.innerText = (months.toString()).padStart(2, 0);
-  daysTag.innerText = (days.toString()).padStart(2, 0);
+  let y = 0, m = 0, d = 0;
+
+  setInterval(() => {
+    if (y > years) return;
+    yearsTag.innerText = (y.toString()).padStart(2, 0);
+    y++;
+  }, 1);
+
+  setInterval(() => {
+    if (m > months) return;
+    monthsTag.innerText = (m.toString()).padStart(2, 0);
+    m++;
+  }, 1);
+
+  setInterval(() => {
+    if (d > days) return;
+    daysTag.innerText = (d.toString()).padStart(2, 0);
+    d++;
+  }, 1);
+}
+
+function clearAge() {
+  yearsTag.innerText = '--';
+  monthsTag.innerText = '--';
+  daysTag.innerText = '--';
 }
 
 // VALIDATION
@@ -118,6 +140,8 @@ Object.values(inputs).forEach((input) => {
 
 form.addEventListener('submit', (e) => {
   e.preventDefault();
+  clearAge();
+
   checkRequiredFields();
   checkDay();
   checkMonth();
@@ -133,7 +157,12 @@ form.addEventListener('submit', (e) => {
     console.log('all fields valid');
     const {years, months, days} = calculateAge();
     showAge(years, months, days);
+    submitButton.disabled = true;
+
+    setTimeout(() => {
+      submitButton.disabled = false;
+    }, 2000)
   } else {
-    console.log('not yet');
+    return;
   }
 })
