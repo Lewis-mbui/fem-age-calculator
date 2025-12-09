@@ -127,7 +127,7 @@ body {
   background-color: var(--clr-white);
   padding: 2.4rem 1.2rem;
   border-radius: 1.2rem 1.2rem 7rem 1.2rem;
-  max-width: 360px;
+  max-width: 400px;
   margin-inline: auto;
 }
 
