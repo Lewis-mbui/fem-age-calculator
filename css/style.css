@@ -136,6 +136,18 @@ body {
   gap: .5ch;
 }
 
+.form-control.error > label {
+  color: var(--clr-red-400);
+}
+
+.form-control.error > input {
+  border: 1px solid var(--clr-red-400);
+}
+
+.form-control.error .error-message { 
+  display: block;
+}
+
 label {
   color: var(--clr-grey-500);
   text-transform: uppercase;
@@ -151,6 +163,7 @@ label {
   padding-bottom: 3.4rem;
   position: relative;
   border-bottom: 1px solid var(--clr-grey-100);
+  align-items: start;
 }
 
 input {
@@ -161,6 +174,14 @@ input {
   border-radius: 8px;
   outline: 0;
   border: 1px solid var(--clr-grey-100);
+  appearance: textfield;
+}
+
+.error-message {
+  color: red;
+  font-style: italic;
+  font-size: .6rem;
+  display: none;
 }
 
 input:focus {

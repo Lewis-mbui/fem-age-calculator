@@ -11,18 +11,18 @@
       <form class="form" novalidate>
         <div class="form-control">
           <label for="day">Day</label>
-          <input type="text" id="DD" placeholder="DD" />
-          <p class="error"></p>
+          <input type="number" id="DD" placeholder="DD" />
+          <p class="error-message">Must be a valid day</p>
         </div>
         <div class="form-control">
           <label for="month">Month</label>
-          <input type="text" id="month" placeholder="MM" />
-          <p class="error"></p>
+          <input type="number" id="month" placeholder="MM" />
+          <p class="error-message"></p>
         </div>
         <div class="form-control">
           <label for="year">Year</label>
-          <input type="text" id="year" placeholder="YYYY" />
-          <p class="error"></p>
+          <input type="number" id="year" placeholder="YYYY" />
+          <p class="error-message"></p>
         </div>
 
         <button class="button" type="submit">
@@ -30,9 +30,9 @@
         </button>
       </form>
       <div class="age">
-        <p class="years"><span class="colored">38</span> years</p>
-        <p class="months"><span class="colored">3</span> months</p>
-        <p class="years"><span class="colored">26</span> days</p>
+        <p class="years"><span class="colored">--</span> years</p>
+        <p class="months"><span class="colored">--</span> months</p>
+        <p class="years"><span class="colored">--</span> days</p>
       </div>
     </main>
   </body>
